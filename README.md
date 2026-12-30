@@ -13,6 +13,7 @@ Flask ve MSSQL kullanılarak geliştirilmiş web tabanlı bir kütüphane yönet
 - [Ortam Değişkenleri](#ortam-değişkenleri)
 - [Uygulamayı Çalıştırma](#uygulamayı-çalıştırma)
 - [Varsayılan Admin Bilgileri](#varsayılan-admin-bilgileri)
+- [Rol Yetkileri](#rol-yetkileri)
 - [Geliştirici](#geliştirici)
 
 ## Proje Hakkında
@@ -53,7 +54,7 @@ Proje özellikle Flask ile backend geliştirme, MSSQL veritabanı bağlantısı,
 ## Proje Yapısı
 
 ```text
-kutuphane-yonetim-sistemi/
+library_management_system/
 │
 ├── app.py
 ├── database.sql
@@ -81,13 +82,13 @@ kutuphane-yonetim-sistemi/
 Öncelikle projeyi bilgisayarınıza klonlayın:
 
 ```bash
-git clone https://github.com/ardaars/kutuphane-yonetim-sistemi.git
+git clone https://github.com/ardarsslann/library_management_system.git
 ```
 
 Proje klasörüne girin:
 
 ```bash
-cd kutuphane-yonetim-sistemi
+cd library_management_system
 ```
 
 Gerekli Python paketlerini yükleyin:
@@ -195,4 +196,4 @@ Admin kullanıcılar şu işlemleri yapabilir:
 
 **Arda Arslan**
 
-GitHub: [ardaarss](https://github.com/ardaarss)
+GitHub: [ardarsslann](https://github.com/ardarsslann)
